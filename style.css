@@ -1,0 +1,15 @@
+#para {
+    font-family: 'Roboto';
+    font-size: 28px;
+    text-align: center;
+    font-style: italic;
+    background-color: aquamarine;
+    font-weight: bold;
+    text-shadow: 2px 2px 5px red;
+    letter-spacing: 1px;
+    word-spacing: 2px;
+    line-height: 1.5;
+    text-decoration: double underline;
+    text-transform: uppercase;
+    color: white;
+}
