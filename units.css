@@ -1,0 +1,36 @@
+html {
+    font-size: 32px;
+}
+
+/* p {
+    font-size: 16px;
+} */
+
+/* p {
+    font-size: 50%;
+} */
+/* p {
+    font-size: 3rem;
+} */
+
+/* p {
+    font-size: 2em;
+} */
+
+body {
+    background-color: aquamarine;
+    height: 200vh;
+    width: 50vw;
+}
+
+div {
+    background-color: blueviolet;
+    height: 100vh;
+    width: 20vw;
+}
+
+div.vmax {
+    font-size: 10vmin;
+    height: 100vh;
+    width: 20vw;
+}
